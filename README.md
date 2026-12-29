@@ -35,6 +35,12 @@ Modern web application for running a chocolate factory with **working sidebar na
 
 All sidebar links and buttons work without a build step.
 
+### Add roasting batch tracker
+
+Track roasting batches, assigned equipment, and batch processing status.
+
+- Module: `feature-modules/cocoaforge50/roasting-batch-tracker.js`
+- Export: `RoastingBatchTracker`
 ### Add bean roasting profile manager
 
 Maintain roasting profiles with temperature targets and processing parameters.
