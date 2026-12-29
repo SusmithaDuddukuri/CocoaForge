@@ -34,3 +34,11 @@ Modern web application for running a chocolate factory with **working sidebar na
 2. Open `index.html` in Chrome / Firefox / Edge / Safari
 
 All sidebar links and buttons work without a build step.
+
+### Add conching process tracker
+
+Track conching batches, process duration, and operational observations.
+
+- Module: `feature-modules/cocoaforge50/conching-process-tracker.js`
+- Export: `ConchingProcessTracker`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
