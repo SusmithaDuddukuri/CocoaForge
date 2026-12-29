@@ -34,3 +34,11 @@ Modern web application for running a chocolate factory with **working sidebar na
 2. Open `index.html` in Chrome / Firefox / Edge / Safari
 
 All sidebar links and buttons work without a build step.
+
+### Add machine maintenance planner
+
+Schedule factory equipment maintenance and track maintenance completion.
+
+- Module: `feature-modules/cocoaforge50/machine-maintenance-planner.js`
+- Export: `MachineMaintenancePlanner`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
