@@ -34,3 +34,11 @@ Modern web application for running a chocolate factory with **working sidebar na
 2. Open `index.html` in Chrome / Firefox / Edge / Safari
 
 All sidebar links and buttons work without a build step.
+
+### Add mould inventory manager
+
+Manage chocolate mould inventory, availability, and condition records.
+
+- Module: `feature-modules/cocoaforge50/mould-inventory-manager.js`
+- Export: `MouldInventoryManager`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
