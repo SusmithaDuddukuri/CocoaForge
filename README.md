@@ -35,6 +35,12 @@ Modern web application for running a chocolate factory with **working sidebar na
 
 All sidebar links and buttons work without a build step.
 
+### Add packaging material inventory
+
+Track wrappers, boxes, labels, and other packaging material stock.
+
+- Module: `feature-modules/cocoaforge50/packaging-material-inventory.js`
+- Export: `PackagingMaterialInventory`
 ### Add packaging design catalogue
 
 Maintain packaging designs, product associations, and revision information.
