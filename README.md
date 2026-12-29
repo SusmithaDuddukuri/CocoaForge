@@ -35,6 +35,12 @@ Modern web application for running a chocolate factory with **working sidebar na
 
 All sidebar links and buttons work without a build step.
 
+### Add stock rotation controller
+
+Organize inventory rotation using product expiry and receiving dates.
+
+- Module: `feature-modules/cocoaforge50/stock-rotation-controller.js`
+- Export: `StockRotationController`
 ### Add warehouse bin allocation
 
 Assign product batches to warehouse bins and track storage allocation.
