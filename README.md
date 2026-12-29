@@ -34,3 +34,11 @@ Modern web application for running a chocolate factory with **working sidebar na
 2. Open `index.html` in Chrome / Firefox / Edge / Safari
 
 All sidebar links and buttons work without a build step.
+
+### Add ingredient allergen register
+
+Track allergens associated with chocolate ingredients and product formulations.
+
+- Module: `feature-modules/cocoaforge50/ingredient-allergen-register.js`
+- Export: `IngredientAllergenRegister`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
