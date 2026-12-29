@@ -35,6 +35,12 @@ Modern web application for running a chocolate factory with **working sidebar na
 
 All sidebar links and buttons work without a build step.
 
+### Add raw material reorder planner
+
+Manage raw material reorder thresholds and replenishment planning.
+
+- Module: `feature-modules/cocoaforge50/raw-material-reorder-planner.js`
+- Export: `RawMaterialReorderPlanner`
 ### Add stock rotation controller
 
 Organize inventory rotation using product expiry and receiving dates.
