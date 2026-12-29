@@ -35,6 +35,12 @@ Modern web application for running a chocolate factory with **working sidebar na
 
 All sidebar links and buttons work without a build step.
 
+### Add chocolate recipe versioning
+
+Maintain recipe versions, revision notes, and historical formulation changes.
+
+- Module: `feature-modules/cocoaforge50/chocolate-recipe-versioning.js`
+- Export: `ChocolateRecipeVersioning`
 ### Add cocoa blending formulator
 
 Manage cocoa blend recipes and ingredient proportions.
