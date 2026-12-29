@@ -35,6 +35,12 @@ Modern web application for running a chocolate factory with **working sidebar na
 
 All sidebar links and buttons work without a build step.
 
+### Add packaging line quality check
+
+Record packaging inspections and identify packaging defects.
+
+- Module: `feature-modules/cocoaforge50/packaging-line-quality-check.js`
+- Export: `PackagingLineQualityCheck`
 ### Add machine downtime register
 
 Record production equipment downtime, causes, and restoration status.
