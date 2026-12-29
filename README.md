@@ -35,6 +35,12 @@ Modern web application for running a chocolate factory with **working sidebar na
 
 All sidebar links and buttons work without a build step.
 
+### Add warehouse bin allocation
+
+Assign product batches to warehouse bins and track storage allocation.
+
+- Module: `feature-modules/cocoaforge50/warehouse-bin-allocation.js`
+- Export: `WarehouseBinAllocation`
 ### Add finished goods warehouse
 
 Manage finished chocolate product storage locations and stock records.
