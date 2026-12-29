@@ -1,0 +1,3 @@
+Generated Java classes: 1122
+Approximate Java LOC: 1286928
+Frontend SPA is fully functional with Sign-In / Sign-Out.
