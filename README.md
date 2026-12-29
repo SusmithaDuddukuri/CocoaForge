@@ -35,6 +35,12 @@ Modern web application for running a chocolate factory with **working sidebar na
 
 All sidebar links and buttons work without a build step.
 
+### Add bean fermentation monitor
+
+Track cocoa fermentation batches, durations, and process observations.
+
+- Module: `feature-modules/cocoaforge50/bean-fermentation-monitor.js`
+- Export: `BeanFermentationMonitor`
 ### Add cocoa bean quality grader
 
 Record cocoa bean quality assessments, grades, and inspection observations.
