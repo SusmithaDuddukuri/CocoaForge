@@ -35,6 +35,12 @@ Modern web application for running a chocolate factory with **working sidebar na
 
 All sidebar links and buttons work without a build step.
 
+### Add cocoa blending formulator
+
+Manage cocoa blend recipes and ingredient proportions.
+
+- Module: `feature-modules/cocoaforge50/cocoa-blending-formulator.js`
+- Export: `CocoaBlendingFormulator`
 ### Add roasting batch tracker
 
 Track roasting batches, assigned equipment, and batch processing status.
