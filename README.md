@@ -34,3 +34,11 @@ Modern web application for running a chocolate factory with **working sidebar na
 2. Open `index.html` in Chrome / Firefox / Edge / Safari
 
 All sidebar links and buttons work without a build step.
+
+### Add laboratory test register
+
+Maintain laboratory testing records for raw materials and finished products.
+
+- Module: `feature-modules/cocoaforge50/laboratory-test-register.js`
+- Export: `LaboratoryTestRegister`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
