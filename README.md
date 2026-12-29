@@ -34,3 +34,11 @@ Modern web application for running a chocolate factory with **working sidebar na
 2. Open `index.html` in Chrome / Firefox / Edge / Safari
 
 All sidebar links and buttons work without a build step.
+
+### Add chocolate recipe versioning
+
+Maintain recipe versions, revision notes, and historical formulation changes.
+
+- Module: `feature-modules/cocoaforge50/chocolate-recipe-versioning.js`
+- Export: `ChocolateRecipeVersioning`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
