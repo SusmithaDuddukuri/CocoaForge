@@ -34,3 +34,11 @@ Modern web application for running a chocolate factory with **working sidebar na
 2. Open `index.html` in Chrome / Firefox / Edge / Safari
 
 All sidebar links and buttons work without a build step.
+
+### Add food safety audit manager
+
+Track food safety audit observations, findings, and corrective actions.
+
+- Module: `feature-modules/cocoaforge50/food-safety-audit-manager.js`
+- Export: `FoodSafetyAuditManager`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
