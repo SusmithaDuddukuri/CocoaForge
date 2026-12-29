@@ -41,4 +41,34 @@ Maintain roasting profiles with temperature targets and processing parameters.
 
 - Module: `feature-modules/cocoaforge50/bean-roasting-profile-manager.js`
 - Export: `BeanRoastingProfileManager`
+### Add cocoa moisture analyzer
+
+Record moisture measurements and evaluate cocoa storage readiness.
+
+- Module: `feature-modules/cocoaforge50/cocoa-moisture-analyzer.js`
+- Export: `CocoaMoistureAnalyzer`
+### Add bean drying scheduler
+
+Schedule drying activities and record drying completion details.
+
+- Module: `feature-modules/cocoaforge50/bean-drying-scheduler.js`
+- Export: `BeanDryingScheduler`
+### Add bean fermentation monitor
+
+Track cocoa fermentation batches, durations, and process observations.
+
+- Module: `feature-modules/cocoaforge50/bean-fermentation-monitor.js`
+- Export: `BeanFermentationMonitor`
+### Add cocoa bean quality grader
+
+Record cocoa bean quality assessments, grades, and inspection observations.
+
+- Module: `feature-modules/cocoaforge50/cocoa-bean-quality-grader.js`
+- Export: `CocoaBeanQualityGrader`
+### Add cocoa bean origin registry
+
+Maintain cocoa bean sourcing origins, farm details, and provenance records.
+
+- Module: `feature-modules/cocoaforge50/cocoa-bean-origin-registry.js`
+- Export: `CocoaBeanOriginRegistry`
 - Includes record creation, lookup, updates, deletion, filtering, and summary operations.
