@@ -34,3 +34,11 @@ Modern web application for running a chocolate factory with **working sidebar na
 2. Open `index.html` in Chrome / Firefox / Edge / Safari
 
 All sidebar links and buttons work without a build step.
+
+### Add retailer account registry
+
+Maintain retailer account details, contacts, and business status.
+
+- Module: `feature-modules/cocoaforge50/retailer-account-registry.js`
+- Export: `RetailerAccountRegistry`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
