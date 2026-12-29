@@ -34,3 +34,11 @@ Modern web application for running a chocolate factory with **working sidebar na
 2. Open `index.html` in Chrome / Firefox / Edge / Safari
 
 All sidebar links and buttons work without a build step.
+
+### Add factory profitability summary
+
+Summarize production costs, product revenue, and profitability indicators.
+
+- Module: `feature-modules/cocoaforge50/factory-profitability-summary.js`
+- Export: `FactoryProfitabilitySummary`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
