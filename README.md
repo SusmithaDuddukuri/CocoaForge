@@ -41,4 +41,22 @@ Schedule drying activities and record drying completion details.
 
 - Module: `feature-modules/cocoaforge50/bean-drying-scheduler.js`
 - Export: `BeanDryingScheduler`
+### Add bean fermentation monitor
+
+Track cocoa fermentation batches, durations, and process observations.
+
+- Module: `feature-modules/cocoaforge50/bean-fermentation-monitor.js`
+- Export: `BeanFermentationMonitor`
+### Add cocoa bean quality grader
+
+Record cocoa bean quality assessments, grades, and inspection observations.
+
+- Module: `feature-modules/cocoaforge50/cocoa-bean-quality-grader.js`
+- Export: `CocoaBeanQualityGrader`
+### Add cocoa bean origin registry
+
+Maintain cocoa bean sourcing origins, farm details, and provenance records.
+
+- Module: `feature-modules/cocoaforge50/cocoa-bean-origin-registry.js`
+- Export: `CocoaBeanOriginRegistry`
 - Includes record creation, lookup, updates, deletion, filtering, and summary operations.
