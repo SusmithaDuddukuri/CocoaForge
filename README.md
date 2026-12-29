@@ -35,6 +35,12 @@ Modern web application for running a chocolate factory with **working sidebar na
 
 All sidebar links and buttons work without a build step.
 
+### Add batch expiry calculator
+
+Calculate batch expiry dates using production and shelf-life information.
+
+- Module: `feature-modules/cocoaforge50/batch-expiry-calculator.js`
+- Export: `BatchExpiryCalculator`
 ### Add packaging material inventory
 
 Track wrappers, boxes, labels, and other packaging material stock.
