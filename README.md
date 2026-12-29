@@ -34,3 +34,11 @@ Modern web application for running a chocolate factory with **working sidebar na
 2. Open `index.html` in Chrome / Firefox / Edge / Safari
 
 All sidebar links and buttons work without a build step.
+
+### Add cocoa bean origin registry
+
+Maintain cocoa bean sourcing origins, farm details, and provenance records.
+
+- Module: `feature-modules/cocoaforge50/cocoa-bean-origin-registry.js`
+- Export: `CocoaBeanOriginRegistry`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
