@@ -35,6 +35,12 @@ Modern web application for running a chocolate factory with **working sidebar na
 
 All sidebar links and buttons work without a build step.
 
+### Add ingredient substitution rules
+
+Manage approved ingredient substitutions and recipe compatibility conditions.
+
+- Module: `feature-modules/cocoaforge50/ingredient-substitution-rules.js`
+- Export: `IngredientSubstitutionRules`
 ### Add chocolate recipe versioning
 
 Maintain recipe versions, revision notes, and historical formulation changes.
