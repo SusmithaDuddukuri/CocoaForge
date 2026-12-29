@@ -35,6 +35,12 @@ Modern web application for running a chocolate factory with **working sidebar na
 
 All sidebar links and buttons work without a build step.
 
+### Add bean drying scheduler
+
+Schedule drying activities and record drying completion details.
+
+- Module: `feature-modules/cocoaforge50/bean-drying-scheduler.js`
+- Export: `BeanDryingScheduler`
 ### Add bean fermentation monitor
 
 Track cocoa fermentation batches, durations, and process observations.
