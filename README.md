@@ -35,6 +35,12 @@ Modern web application for running a chocolate factory with **working sidebar na
 
 All sidebar links and buttons work without a build step.
 
+### Add cocoa bean quality grader
+
+Record cocoa bean quality assessments, grades, and inspection observations.
+
+- Module: `feature-modules/cocoaforge50/cocoa-bean-quality-grader.js`
+- Export: `CocoaBeanQualityGrader`
 ### Add cocoa bean origin registry
 
 Maintain cocoa bean sourcing origins, farm details, and provenance records.
