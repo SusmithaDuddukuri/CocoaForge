@@ -35,6 +35,12 @@ Modern web application for running a chocolate factory with **working sidebar na
 
 All sidebar links and buttons work without a build step.
 
+### Add production line scheduler
+
+Schedule chocolate manufacturing jobs across available production lines.
+
+- Module: `feature-modules/cocoaforge50/production-line-scheduler.js`
+- Export: `ProductionLineScheduler`
 ### Add mould cleaning register
 
 Record mould cleaning schedules, completion status, and inspection results.
