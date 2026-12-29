@@ -35,6 +35,12 @@ Modern web application for running a chocolate factory with **working sidebar na
 
 All sidebar links and buttons work without a build step.
 
+### Add nutrition label generator
+
+Organize nutritional values and generate structured nutrition label records.
+
+- Module: `feature-modules/cocoaforge50/nutrition-label-generator.js`
+- Export: `NutritionLabelGenerator`
 ### Add ingredient allergen register
 
 Track allergens associated with chocolate ingredients and product formulations.
