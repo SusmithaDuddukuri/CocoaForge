@@ -34,3 +34,11 @@ Modern web application for running a chocolate factory with **working sidebar na
 2. Open `index.html` in Chrome / Firefox / Edge / Safari
 
 All sidebar links and buttons work without a build step.
+
+### Add product recall tracker
+
+Record product recall cases, affected batches, and resolution progress.
+
+- Module: `feature-modules/cocoaforge50/product-recall-tracker.js`
+- Export: `ProductRecallTracker`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
