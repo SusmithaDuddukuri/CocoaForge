@@ -34,3 +34,11 @@ Modern web application for running a chocolate factory with **working sidebar na
 2. Open `index.html` in Chrome / Firefox / Edge / Safari
 
 All sidebar links and buttons work without a build step.
+
+### Add chocolate gift bundle builder
+
+Create gift bundles from chocolate products and packaging options.
+
+- Module: `feature-modules/cocoaforge50/chocolate-gift-bundle-builder.js`
+- Export: `ChocolateGiftBundleBuilder`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
