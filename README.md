@@ -34,3 +34,11 @@ Modern web application for running a chocolate factory with **working sidebar na
 2. Open `index.html` in Chrome / Firefox / Edge / Safari
 
 All sidebar links and buttons work without a build step.
+
+### Add batch expiry calculator
+
+Calculate batch expiry dates using production and shelf-life information.
+
+- Module: `feature-modules/cocoaforge50/batch-expiry-calculator.js`
+- Export: `BatchExpiryCalculator`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
