@@ -34,3 +34,11 @@ Modern web application for running a chocolate factory with **working sidebar na
 2. Open `index.html` in Chrome / Firefox / Edge / Safari
 
 All sidebar links and buttons work without a build step.
+
+### Add packaging design catalogue
+
+Maintain packaging designs, product associations, and revision information.
+
+- Module: `feature-modules/cocoaforge50/packaging-design-catalogue.js`
+- Export: `PackagingDesignCatalogue`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
