@@ -34,3 +34,11 @@ Modern web application for running a chocolate factory with **working sidebar na
 2. Open `index.html` in Chrome / Firefox / Edge / Safari
 
 All sidebar links and buttons work without a build step.
+
+### Add roasting batch tracker
+
+Track roasting batches, assigned equipment, and batch processing status.
+
+- Module: `feature-modules/cocoaforge50/roasting-batch-tracker.js`
+- Export: `RoastingBatchTracker`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
