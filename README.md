@@ -34,3 +34,11 @@ Modern web application for running a chocolate factory with **working sidebar na
 2. Open `index.html` in Chrome / Firefox / Edge / Safari
 
 All sidebar links and buttons work without a build step.
+
+### Add factory performance dashboard data
+
+Summarize production, quality, inventory, and factory performance indicators.
+
+- Module: `feature-modules/cocoaforge50/factory-performance-dashboard-data.js`
+- Export: `FactoryPerformanceDashboardData`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
