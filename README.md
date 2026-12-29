@@ -34,3 +34,11 @@ Modern web application for running a chocolate factory with **working sidebar na
 2. Open `index.html` in Chrome / Firefox / Edge / Safari
 
 All sidebar links and buttons work without a build step.
+
+### Add finished goods warehouse
+
+Manage finished chocolate product storage locations and stock records.
+
+- Module: `feature-modules/cocoaforge50/finished-goods-warehouse.js`
+- Export: `FinishedGoodsWarehouse`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
