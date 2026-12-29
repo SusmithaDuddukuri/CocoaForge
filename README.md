@@ -34,3 +34,11 @@ Modern web application for running a chocolate factory with **working sidebar na
 2. Open `index.html` in Chrome / Firefox / Edge / Safari
 
 All sidebar links and buttons work without a build step.
+
+### Add stock rotation controller
+
+Organize inventory rotation using product expiry and receiving dates.
+
+- Module: `feature-modules/cocoaforge50/stock-rotation-controller.js`
+- Export: `StockRotationController`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
