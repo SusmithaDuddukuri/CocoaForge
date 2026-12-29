@@ -35,6 +35,12 @@ Modern web application for running a chocolate factory with **working sidebar na
 
 All sidebar links and buttons work without a build step.
 
+### Add production capacity planner
+
+Calculate planned production capacity and compare it with factory demand.
+
+- Module: `feature-modules/cocoaforge50/production-capacity-planner.js`
+- Export: `ProductionCapacityPlanner`
 ### Add production line scheduler
 
 Schedule chocolate manufacturing jobs across available production lines.
