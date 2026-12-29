@@ -41,6 +41,12 @@ Record shift handover notes, pending work, and operational issues.
 
 - Module: `feature-modules/cocoaforge50/production-shift-handover.js`
 - Export: `ProductionShiftHandover`
+### Add production capacity planner
+
+Calculate planned production capacity and compare it with factory demand.
+
+- Module: `feature-modules/cocoaforge50/production-capacity-planner.js`
+- Export: `ProductionCapacityPlanner`
 ### Add production line scheduler
 
 Schedule chocolate manufacturing jobs across available production lines.
