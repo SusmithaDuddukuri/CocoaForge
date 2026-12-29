@@ -41,4 +41,64 @@ Track allergens associated with chocolate ingredients and product formulations.
 
 - Module: `feature-modules/cocoaforge50/ingredient-allergen-register.js`
 - Export: `IngredientAllergenRegister`
+### Add ingredient substitution rules
+
+Manage approved ingredient substitutions and recipe compatibility conditions.
+
+- Module: `feature-modules/cocoaforge50/ingredient-substitution-rules.js`
+- Export: `IngredientSubstitutionRules`
+### Add chocolate recipe versioning
+
+Maintain recipe versions, revision notes, and historical formulation changes.
+
+- Module: `feature-modules/cocoaforge50/chocolate-recipe-versioning.js`
+- Export: `ChocolateRecipeVersioning`
+### Add cocoa blending formulator
+
+Manage cocoa blend recipes and ingredient proportions.
+
+- Module: `feature-modules/cocoaforge50/cocoa-blending-formulator.js`
+- Export: `CocoaBlendingFormulator`
+### Add roasting batch tracker
+
+Track roasting batches, assigned equipment, and batch processing status.
+
+- Module: `feature-modules/cocoaforge50/roasting-batch-tracker.js`
+- Export: `RoastingBatchTracker`
+### Add bean roasting profile manager
+
+Maintain roasting profiles with temperature targets and processing parameters.
+
+- Module: `feature-modules/cocoaforge50/bean-roasting-profile-manager.js`
+- Export: `BeanRoastingProfileManager`
+### Add cocoa moisture analyzer
+
+Record moisture measurements and evaluate cocoa storage readiness.
+
+- Module: `feature-modules/cocoaforge50/cocoa-moisture-analyzer.js`
+- Export: `CocoaMoistureAnalyzer`
+### Add bean drying scheduler
+
+Schedule drying activities and record drying completion details.
+
+- Module: `feature-modules/cocoaforge50/bean-drying-scheduler.js`
+- Export: `BeanDryingScheduler`
+### Add bean fermentation monitor
+
+Track cocoa fermentation batches, durations, and process observations.
+
+- Module: `feature-modules/cocoaforge50/bean-fermentation-monitor.js`
+- Export: `BeanFermentationMonitor`
+### Add cocoa bean quality grader
+
+Record cocoa bean quality assessments, grades, and inspection observations.
+
+- Module: `feature-modules/cocoaforge50/cocoa-bean-quality-grader.js`
+- Export: `CocoaBeanQualityGrader`
+### Add cocoa bean origin registry
+
+Maintain cocoa bean sourcing origins, farm details, and provenance records.
+
+- Module: `feature-modules/cocoaforge50/cocoa-bean-origin-registry.js`
+- Export: `CocoaBeanOriginRegistry`
 - Includes record creation, lookup, updates, deletion, filtering, and summary operations.
