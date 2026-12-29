@@ -35,6 +35,12 @@ Modern web application for running a chocolate factory with **working sidebar na
 
 All sidebar links and buttons work without a build step.
 
+### Add ingredient allergen register
+
+Track allergens associated with chocolate ingredients and product formulations.
+
+- Module: `feature-modules/cocoaforge50/ingredient-allergen-register.js`
+- Export: `IngredientAllergenRegister`
 ### Add ingredient substitution rules
 
 Manage approved ingredient substitutions and recipe compatibility conditions.
