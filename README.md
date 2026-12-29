@@ -34,3 +34,11 @@ Modern web application for running a chocolate factory with **working sidebar na
 2. Open `index.html` in Chrome / Firefox / Edge / Safari
 
 All sidebar links and buttons work without a build step.
+
+### Add factory energy monitor
+
+Track energy consumption observations across factory equipment and production areas.
+
+- Module: `feature-modules/cocoaforge50/factory-energy-monitor.js`
+- Export: `FactoryEnergyMonitor`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
