@@ -35,6 +35,12 @@ Modern web application for running a chocolate factory with **working sidebar na
 
 All sidebar links and buttons work without a build step.
 
+### Add mould inventory manager
+
+Manage chocolate mould inventory, availability, and condition records.
+
+- Module: `feature-modules/cocoaforge50/mould-inventory-manager.js`
+- Export: `MouldInventoryManager`
 ### Add conching process tracker
 
 Track conching batches, process duration, and operational observations.
