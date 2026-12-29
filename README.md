@@ -34,3 +34,11 @@ Modern web application for running a chocolate factory with **working sidebar na
 2. Open `index.html` in Chrome / Firefox / Edge / Safari
 
 All sidebar links and buttons work without a build step.
+
+### Add product defect classifier
+
+Categorize chocolate manufacturing defects and track corrective actions.
+
+- Module: `feature-modules/cocoaforge50/product-defect-classifier.js`
+- Export: `ProductDefectClassifier`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
