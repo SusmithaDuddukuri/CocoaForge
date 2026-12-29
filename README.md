@@ -35,6 +35,12 @@ Modern web application for running a chocolate factory with **working sidebar na
 
 All sidebar links and buttons work without a build step.
 
+### Add cocoa moisture analyzer
+
+Record moisture measurements and evaluate cocoa storage readiness.
+
+- Module: `feature-modules/cocoaforge50/cocoa-moisture-analyzer.js`
+- Export: `CocoaMoistureAnalyzer`
 ### Add bean drying scheduler
 
 Schedule drying activities and record drying completion details.
