@@ -34,3 +34,11 @@ Modern web application for running a chocolate factory with **working sidebar na
 2. Open `index.html` in Chrome / Firefox / Edge / Safari
 
 All sidebar links and buttons work without a build step.
+
+### Add product cost breakdown
+
+Calculate product cost components from ingredients, packaging, and production expenses.
+
+- Module: `feature-modules/cocoaforge50/product-cost-breakdown.js`
+- Export: `ProductCostBreakdown`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
