@@ -35,6 +35,12 @@ Modern web application for running a chocolate factory with **working sidebar na
 
 All sidebar links and buttons work without a build step.
 
+### Add conching process tracker
+
+Track conching batches, process duration, and operational observations.
+
+- Module: `feature-modules/cocoaforge50/conching-process-tracker.js`
+- Export: `ConchingProcessTracker`
 ### Add chocolate tempering monitor
 
 Record tempering stages, temperature observations, and batch status.
