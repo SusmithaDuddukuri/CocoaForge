@@ -35,6 +35,12 @@ Modern web application for running a chocolate factory with **working sidebar na
 
 All sidebar links and buttons work without a build step.
 
+### Add mould cleaning register
+
+Record mould cleaning schedules, completion status, and inspection results.
+
+- Module: `feature-modules/cocoaforge50/mould-cleaning-register.js`
+- Export: `MouldCleaningRegister`
 ### Add mould inventory manager
 
 Manage chocolate mould inventory, availability, and condition records.
