@@ -34,3 +34,11 @@ Modern web application for running a chocolate factory with **working sidebar na
 2. Open `index.html` in Chrome / Firefox / Edge / Safari
 
 All sidebar links and buttons work without a build step.
+
+### Add waste material register
+
+Record manufacturing waste quantities, categories, and disposal information.
+
+- Module: `feature-modules/cocoaforge50/waste-material-register.js`
+- Export: `WasteMaterialRegister`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
