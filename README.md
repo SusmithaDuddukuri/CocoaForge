@@ -35,6 +35,12 @@ Modern web application for running a chocolate factory with **working sidebar na
 
 All sidebar links and buttons work without a build step.
 
+### Add production shift handover
+
+Record shift handover notes, pending work, and operational issues.
+
+- Module: `feature-modules/cocoaforge50/production-shift-handover.js`
+- Export: `ProductionShiftHandover`
 ### Add production capacity planner
 
 Calculate planned production capacity and compare it with factory demand.
