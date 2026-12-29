@@ -35,6 +35,12 @@ Modern web application for running a chocolate factory with **working sidebar na
 
 All sidebar links and buttons work without a build step.
 
+### Add chocolate tempering monitor
+
+Record tempering stages, temperature observations, and batch status.
+
+- Module: `feature-modules/cocoaforge50/chocolate-tempering-monitor.js`
+- Export: `ChocolateTemperingMonitor`
 ### Add nutrition label generator
 
 Organize nutritional values and generate structured nutrition label records.
