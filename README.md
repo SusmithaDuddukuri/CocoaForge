@@ -34,3 +34,11 @@ Modern web application for running a chocolate factory with **working sidebar na
 2. Open `index.html` in Chrome / Firefox / Edge / Safari
 
 All sidebar links and buttons work without a build step.
+
+### Add purchase order approval
+
+Record purchase order approval requests and decision history.
+
+- Module: `feature-modules/cocoaforge50/purchase-order-approval.js`
+- Export: `PurchaseOrderApproval`
+- Includes record creation, lookup, updates, deletion, filtering, and summary operations.
