@@ -35,6 +35,12 @@ Modern web application for running a chocolate factory with **working sidebar na
 
 All sidebar links and buttons work without a build step.
 
+### Add machine downtime register
+
+Record production equipment downtime, causes, and restoration status.
+
+- Module: `feature-modules/cocoaforge50/machine-downtime-register.js`
+- Export: `MachineDowntimeRegister`
 ### Add machine maintenance planner
 
 Schedule factory equipment maintenance and track maintenance completion.
