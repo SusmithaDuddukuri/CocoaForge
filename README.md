@@ -35,6 +35,12 @@ Modern web application for running a chocolate factory with **working sidebar na
 
 All sidebar links and buttons work without a build step.
 
+### Add waste material register
+
+Record manufacturing waste quantities, categories, and disposal information.
+
+- Module: `feature-modules/cocoaforge50/waste-material-register.js`
+- Export: `WasteMaterialRegister`
 ### Add incoming material inspector
 
 Track incoming ingredient inspections, accepted quantities, and rejection reasons.
