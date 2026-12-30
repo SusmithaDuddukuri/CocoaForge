@@ -35,6 +35,12 @@ Modern web application for running a chocolate factory with **working sidebar na
 
 All sidebar links and buttons work without a build step.
 
+### Add supplier contract register
+
+Maintain supplier contract details, validity periods, and renewal status.
+
+- Module: `feature-modules/cocoaforge50/supplier-contract-register.js`
+- Export: `SupplierContractRegister`
 ### Add raw material reorder planner
 
 Manage raw material reorder thresholds and replenishment planning.
