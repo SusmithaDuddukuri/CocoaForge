@@ -35,6 +35,12 @@ Modern web application for running a chocolate factory with **working sidebar na
 
 All sidebar links and buttons work without a build step.
 
+### Add purchase order approval
+
+Record purchase order approval requests and decision history.
+
+- Module: `feature-modules/cocoaforge50/purchase-order-approval.js`
+- Export: `PurchaseOrderApproval`
 ### Add supplier quality scorecard
 
 Track supplier quality performance using delivery and inspection records.
