@@ -35,6 +35,12 @@ Modern web application for running a chocolate factory with **working sidebar na
 
 All sidebar links and buttons work without a build step.
 
+### Add supplier quality scorecard
+
+Track supplier quality performance using delivery and inspection records.
+
+- Module: `feature-modules/cocoaforge50/supplier-quality-scorecard.js`
+- Export: `SupplierQualityScorecard`
 ### Add supplier contract register
 
 Maintain supplier contract details, validity periods, and renewal status.
