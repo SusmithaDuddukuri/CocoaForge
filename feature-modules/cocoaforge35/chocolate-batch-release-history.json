@@ -1,0 +1,17 @@
+﻿{
+    "id":  "chocolate-batch-release-history",
+    "name":  "Add chocolate batch release history",
+    "description":  "Maintain finished batch release decisions and approval history.",
+    "module":  "CocoaForge",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "batchId",
+                   "reference",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
