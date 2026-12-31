@@ -1,0 +1,17 @@
+﻿{
+    "id":  "factory-waste-segregation",
+    "name":  "Add factory waste segregation",
+    "description":  "Record waste categories, segregation checks and disposal details.",
+    "module":  "CocoaForge",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "batchId",
+                   "reference",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
