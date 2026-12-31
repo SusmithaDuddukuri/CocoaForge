@@ -1,0 +1,17 @@
+﻿{
+    "id":  "bean-fermentation-schedule",
+    "name":  "Add bean fermentation schedule",
+    "description":  "Plan fermentation batches and track their scheduled processing stages.",
+    "module":  "CocoaForge",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "batchId",
+                   "reference",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
