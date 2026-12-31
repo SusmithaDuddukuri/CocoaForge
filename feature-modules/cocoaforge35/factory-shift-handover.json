@@ -1,0 +1,17 @@
+﻿{
+    "id":  "factory-shift-handover",
+    "name":  "Add factory shift handover",
+    "description":  "Record shift handover notes, pending work and operational issues.",
+    "module":  "CocoaForge",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "batchId",
+                   "reference",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
