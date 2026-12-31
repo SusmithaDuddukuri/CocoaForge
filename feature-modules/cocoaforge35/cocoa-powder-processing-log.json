@@ -1,0 +1,17 @@
+﻿{
+    "id":  "cocoa-powder-processing-log",
+    "name":  "Add cocoa powder processing log",
+    "description":  "Track cocoa powder processing stages and batch outcomes.",
+    "module":  "CocoaForge",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "batchId",
+                   "reference",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
