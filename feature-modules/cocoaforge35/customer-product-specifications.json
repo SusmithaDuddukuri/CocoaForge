@@ -1,0 +1,17 @@
+﻿{
+    "id":  "customer-product-specifications",
+    "name":  "Add customer product specifications",
+    "description":  "Maintain customer-specific product requirements and specifications.",
+    "module":  "CocoaForge",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "batchId",
+                   "reference",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
