@@ -1,0 +1,17 @@
+﻿{
+    "id":  "factory-water-usage-log",
+    "name":  "Add factory water usage log",
+    "description":  "Track water consumption across factory operations.",
+    "module":  "CocoaForge",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "batchId",
+                   "reference",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
