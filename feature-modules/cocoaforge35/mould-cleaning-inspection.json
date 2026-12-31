@@ -1,0 +1,17 @@
+﻿{
+    "id":  "mould-cleaning-inspection",
+    "name":  "Add mould cleaning inspection",
+    "description":  "Track mould cleaning checks and inspection outcomes.",
+    "module":  "CocoaForge",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "batchId",
+                   "reference",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
