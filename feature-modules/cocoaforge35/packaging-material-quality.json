@@ -1,0 +1,17 @@
+﻿{
+    "id":  "packaging-material-quality",
+    "name":  "Add packaging material quality",
+    "description":  "Record packaging material inspections and quality outcomes.",
+    "module":  "CocoaForge",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "batchId",
+                   "reference",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
