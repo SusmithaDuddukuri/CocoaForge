@@ -1,0 +1,17 @@
+﻿{
+    "id":  "chocolate-order-sampling",
+    "name":  "Add chocolate order sampling",
+    "description":  "Coordinate product samples requested for customer orders.",
+    "module":  "CocoaForge",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "batchId",
+                   "reference",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
