@@ -1,0 +1,17 @@
+﻿{
+    "id":  "finished-goods-location-history",
+    "name":  "Add finished goods location history",
+    "description":  "Maintain storage location movements for finished product batches.",
+    "module":  "CocoaForge",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "batchId",
+                   "reference",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
