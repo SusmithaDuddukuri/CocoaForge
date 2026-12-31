@@ -1,0 +1,17 @@
+﻿{
+    "id":  "production-downtime-analysis",
+    "name":  "Add production downtime analysis",
+    "description":  "Capture downtime events and summarize production interruptions.",
+    "module":  "CocoaForge",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "batchId",
+                   "reference",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
