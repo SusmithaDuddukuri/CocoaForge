@@ -1,0 +1,17 @@
+﻿{
+    "id":  "bean-drying-capacity-planner",
+    "name":  "Add bean drying capacity planner",
+    "description":  "Allocate drying capacity across incoming bean batches.",
+    "module":  "CocoaForge",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "batchId",
+                   "reference",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
