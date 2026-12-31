@@ -1,0 +1,17 @@
+﻿{
+    "id":  "cocoa-bean-grade-history",
+    "name":  "Add cocoa bean grade history",
+    "description":  "Maintain grade assessments and historical quality changes for bean lots.",
+    "module":  "CocoaForge",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "batchId",
+                   "reference",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
