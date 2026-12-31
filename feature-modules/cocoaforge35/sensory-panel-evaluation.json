@@ -1,0 +1,17 @@
+﻿{
+    "id":  "sensory-panel-evaluation",
+    "name":  "Add sensory panel evaluation",
+    "description":  "Capture structured tasting feedback from product evaluation panels.",
+    "module":  "CocoaForge",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "batchId",
+                   "reference",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
