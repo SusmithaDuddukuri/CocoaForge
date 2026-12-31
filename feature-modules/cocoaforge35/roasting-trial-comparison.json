@@ -1,0 +1,17 @@
+﻿{
+    "id":  "roasting-trial-comparison",
+    "name":  "Add roasting trial comparison",
+    "description":  "Compare roasting trial outcomes across selected production batches.",
+    "module":  "CocoaForge",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "batchId",
+                   "reference",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
