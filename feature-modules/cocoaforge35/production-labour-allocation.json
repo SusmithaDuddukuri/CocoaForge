@@ -1,0 +1,17 @@
+﻿{
+    "id":  "production-labour-allocation",
+    "name":  "Add production labour allocation",
+    "description":  "Allocate production personnel across scheduled factory activities.",
+    "module":  "CocoaForge",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "batchId",
+                   "reference",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
