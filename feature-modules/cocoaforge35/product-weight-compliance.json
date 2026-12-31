@@ -1,0 +1,17 @@
+﻿{
+    "id":  "product-weight-compliance",
+    "name":  "Add product weight compliance",
+    "description":  "Record finished product weight checks against configured tolerances.",
+    "module":  "CocoaForge",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "batchId",
+                   "reference",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
