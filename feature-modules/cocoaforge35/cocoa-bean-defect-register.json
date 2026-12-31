@@ -1,0 +1,17 @@
+﻿{
+    "id":  "cocoa-bean-defect-register",
+    "name":  "Add cocoa bean defect register",
+    "description":  "Record bean defects, inspection findings and corrective actions.",
+    "module":  "CocoaForge",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "batchId",
+                   "reference",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
