@@ -1,0 +1,17 @@
+﻿{
+    "id":  "chocolate-particle-size-check",
+    "name":  "Add chocolate particle size checks",
+    "description":  "Record particle size inspection results for chocolate batches.",
+    "module":  "CocoaForge",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "batchId",
+                   "reference",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
