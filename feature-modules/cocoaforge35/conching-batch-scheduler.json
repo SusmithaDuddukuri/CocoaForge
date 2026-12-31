@@ -1,0 +1,17 @@
+﻿{
+    "id":  "conching-batch-scheduler",
+    "name":  "Add conching batch scheduler",
+    "description":  "Schedule conching work and allocate batches to available equipment.",
+    "module":  "CocoaForge",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "batchId",
+                   "reference",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
