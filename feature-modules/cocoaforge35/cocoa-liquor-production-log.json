@@ -1,0 +1,17 @@
+﻿{
+    "id":  "cocoa-liquor-production-log",
+    "name":  "Add cocoa liquor production log",
+    "description":  "Track cocoa liquor production runs and their processing details.",
+    "module":  "CocoaForge",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "batchId",
+                   "reference",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
