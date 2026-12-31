@@ -1,0 +1,17 @@
+﻿{
+    "id":  "packaging-artwork-approval",
+    "name":  "Add packaging artwork approval",
+    "description":  "Track packaging artwork versions and approval decisions.",
+    "module":  "CocoaForge",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "batchId",
+                   "reference",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
