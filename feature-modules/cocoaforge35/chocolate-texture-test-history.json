@@ -1,0 +1,17 @@
+﻿{
+    "id":  "chocolate-texture-test-history",
+    "name":  "Add chocolate texture test history",
+    "description":  "Maintain texture test results and historical comparisons.",
+    "module":  "CocoaForge",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "batchId",
+                   "reference",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
