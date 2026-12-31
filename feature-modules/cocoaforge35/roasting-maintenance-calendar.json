@@ -1,0 +1,17 @@
+﻿{
+    "id":  "roasting-maintenance-calendar",
+    "name":  "Add roasting maintenance calendar",
+    "description":  "Schedule preventive maintenance for roasting equipment.",
+    "module":  "CocoaForge",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "batchId",
+                   "reference",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
