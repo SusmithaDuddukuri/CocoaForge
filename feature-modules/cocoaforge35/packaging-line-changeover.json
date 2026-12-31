@@ -1,0 +1,17 @@
+﻿{
+    "id":  "packaging-line-changeover",
+    "name":  "Add packaging line changeover",
+    "description":  "Schedule and record packaging line changeover activities.",
+    "module":  "CocoaForge",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "batchId",
+                   "reference",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
