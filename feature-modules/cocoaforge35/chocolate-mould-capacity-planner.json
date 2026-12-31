@@ -1,0 +1,17 @@
+﻿{
+    "id":  "chocolate-mould-capacity-planner",
+    "name":  "Add chocolate mould capacity planner",
+    "description":  "Plan mould availability and production capacity for chocolate runs.",
+    "module":  "CocoaForge",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "batchId",
+                   "reference",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
