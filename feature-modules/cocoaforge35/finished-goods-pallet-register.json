@@ -1,0 +1,17 @@
+﻿{
+    "id":  "finished-goods-pallet-register",
+    "name":  "Add finished goods pallet register",
+    "description":  "Track pallet identification and finished goods allocation.",
+    "module":  "CocoaForge",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "batchId",
+                   "reference",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
