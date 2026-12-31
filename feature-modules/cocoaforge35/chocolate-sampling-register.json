@@ -1,0 +1,17 @@
+﻿{
+    "id":  "chocolate-sampling-register",
+    "name":  "Add chocolate sampling register",
+    "description":  "Track production samples and their associated quality observations.",
+    "module":  "CocoaForge",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "batchId",
+                   "reference",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
