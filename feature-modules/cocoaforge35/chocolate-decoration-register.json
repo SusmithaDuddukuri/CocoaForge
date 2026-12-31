@@ -1,0 +1,17 @@
+﻿{
+    "id":  "chocolate-decoration-register",
+    "name":  "Add chocolate decoration register",
+    "description":  "Record decoration styles and finishing requirements for products.",
+    "module":  "CocoaForge",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "batchId",
+                   "reference",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
