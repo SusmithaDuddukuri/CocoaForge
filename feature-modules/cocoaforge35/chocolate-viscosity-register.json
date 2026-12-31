@@ -1,0 +1,17 @@
+﻿{
+    "id":  "chocolate-viscosity-register",
+    "name":  "Add chocolate viscosity register",
+    "description":  "Capture viscosity measurements and acceptance observations.",
+    "module":  "CocoaForge",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "batchId",
+                   "reference",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
