@@ -1,0 +1,17 @@
+﻿{
+    "id":  "roasting-profile-library",
+    "name":  "Add roasting profile library",
+    "description":  "Store reusable roasting profiles with temperature and duration settings.",
+    "module":  "CocoaForge",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "batchId",
+                   "reference",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
