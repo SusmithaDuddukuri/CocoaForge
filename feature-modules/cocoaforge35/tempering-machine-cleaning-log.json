@@ -1,0 +1,17 @@
+﻿{
+    "id":  "tempering-machine-cleaning-log",
+    "name":  "Add tempering machine cleaning log",
+    "description":  "Maintain cleaning records for chocolate tempering equipment.",
+    "module":  "CocoaForge",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "batchId",
+                   "reference",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
