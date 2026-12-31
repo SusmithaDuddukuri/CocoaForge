@@ -1,0 +1,17 @@
+﻿{
+    "id":  "cocoa-bean-origin-audit",
+    "name":  "Add cocoa bean origin audit",
+    "description":  "Record origin details and audit evidence for incoming cocoa bean lots.",
+    "module":  "CocoaForge",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "batchId",
+                   "reference",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
