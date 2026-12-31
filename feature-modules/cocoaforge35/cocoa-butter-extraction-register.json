@@ -1,0 +1,17 @@
+﻿{
+    "id":  "cocoa-butter-extraction-register",
+    "name":  "Add cocoa butter extraction register",
+    "description":  "Record extraction runs, yields and associated production batches.",
+    "module":  "CocoaForge",
+    "status":  "planned",
+    "createdAt":  "2026-12-31",
+    "fields":  [
+                   "recordId",
+                   "batchId",
+                   "reference",
+                   "status",
+                   "notes",
+                   "createdAt",
+                   "updatedAt"
+               ]
+}
